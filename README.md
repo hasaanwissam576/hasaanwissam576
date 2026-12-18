@@ -1,18 +1,18 @@
-<!-- Header -->
+<!-- Header Image -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0d1117,50:1f6feb,100:8957e5&text=@ll_io8&fontSize=48&fontColor=f0f6fc&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20%26%20Systems%20Developer&descAlignY=60&descSize=18" width="100%" alt="@ll_io8 Header" />
+  <img src="https://cdn.imagetourls.com/uploads/tyImg/TvfdSN4o.jpg" alt="@ll_io8 Header" width="100%" />
 </p>
 
 <!-- Typing Animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Web+Apps%2C+Tools+%26+Browser+Games;HTML+%7C+CSS+%7C+JS+%7C+C+%7C+C%2B%2B+%7C+C%23+%7C+Python+%7C+Rust+%7C+Lua;Open+to+Software+%26+Web+Development+Opportunities" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+%40ll_io8+%E2%80%94+Full-Stack+%26+Systems+Developer;Building+Web+Apps%2C+Tools+%26+Browser+Games;HTML+%7C+CSS+%7C+JS+%7C+C+%7C+C%2B%2B+%7C+C%23+%7C+Python+%7C+Rust+%7C+Lua" alt="Typing SVG" />
 </p>
 
 <!-- Avatar & Bio -->
 <table align="center" width="100%">
   <tr>
     <td align="center" width="170">
-      <img src="./1000008866.jpg" width="140" height="140" alt="@ll_io8 Avatar" />
+      <img src="https://cdn.imagetourls.com/uploads/tyImg/WKiaB7EQ.jpg" width="140" height="140" alt="@ll_io8 Avatar" />
     </td>
     <td>
       <h3>About Me | نبذة عني</h3>
@@ -75,5 +75,5 @@
 - **Availability:** Open to freelance, remote, and full-time roles.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:8957e5,50:1f6feb,100:0d1117&section=footer" width="100%" alt="Footer" />
+  <sub>Thanks for visiting — feel free to reach out to <strong>@ll_io8</strong> for collaborations or job opportunities.</sub>
 </p>
