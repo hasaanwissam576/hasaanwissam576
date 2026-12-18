@@ -1,88 +1,55 @@
-<!-- Header Image -->
+<!-- Header Banner -->
 <p align="center">
   <img src="https://cdn.imagetourls.com/uploads/tyImg/TvfdSN4o.jpg" alt="@ll_io8 Header" width="100%" />
 </p>
 
 <!-- Typing Animation -->
 <p align="center">
-  <img src="[invalid URL]'m+%40ll_io8+%E2%80%94+Full-Stack+%26+Systems+Developer;Building+Web+Apps%2C+Tools+%26+Browser+Games;HTML+%7C+CSS+%7C+JS+%7C+C+%7C+C%2B%2B+%7C+C%23+%7C+Python+%7C+Rust+%7C+Lua" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hello+Coders+%7C+Full-Stack+%26+Systems+Developer;Web+Apps+%E2%80%A2+Tools+%E2%80%A2+Browser+Games;Find+me+on+Telegram:+%40ll_io8" alt="Typing SVG" />
 </p>
 
-<!-- Avatar & Bio -->
-<table align="center" width="100%">
-  <tr>
-    <td align="center" width="170">
-      <img src="https://cdn.imagetourls.com/uploads/tyImg/WKiaB7EQ.jpg" width="140" height="140" alt="@ll_io8 Avatar" />
-    </td>
-    <td>
-      <h3>About Me | نبذة عني</h3>
-      <p>
-        Hi, I'm <strong>@ll_io8</strong> — a developer who enjoys turning ideas into live, useful products across <strong>web apps</strong>, <strong>developer utilities</strong>, <strong>educational platforms</strong>, and <strong>browser games</strong>.
-      </p>
-      <p dir="rtl" align="right">
-        أهلاً! أنا <strong>@ll_io8</strong>، مطوّر أستمتع بتحويل الأفكار إلى منتجات حقيقية شغالة على الويب تشمل <strong>تطبيقات الويب</strong>، <strong>أدوات المطورين</strong>، <strong>المنصات التعليمية</strong>، و<strong>الألعاب التفاعلية على المتصفح</strong>.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Status-Open%20to%20Work-2ea043?style=flat-square&labelColor=0d1117" alt="Open to Work" />
-        <img src="https://img.shields.io/badge/Projects-7%2B%20Live-8957e5?style=flat-square&labelColor=0d1117" alt="7+ Live Projects" />
-        <a href="https://t.me/ll_io8">
-          <img src="https://img.shields.io/badge/Telegram-@ll__io8-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram @ll_io8" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
+<!-- Profile & Quick Badges -->
+<p align="center">
+  <img src="https://cdn.imagetourls.com/uploads/tyImg/WKiaB7EQ.jpg" width="120" height="120" alt="@ll_io8 Avatar" />
+</p>
 
-<br />
+<p align="center">
+  <a href="https://t.me/ll_io8">
+    <img src="https://img.shields.io/badge/Telegram-@ll__io8-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram @ll_io8" />
+  </a>
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-2ea043?style=for-the-badge&labelColor=0d1117" alt="Open to Work" />
+  <img src="https://img.shields.io/badge/Live%20Projects-7%2B-8957e5?style=for-the-badge&labelColor=0d1117" alt="7+ Live Projects" />
+</p>
 
-## Tech Stack | اللغات والتقنيات
+---
+
+### `tools_I_use;`
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,c,cpp,cs,py,rust,lua&theme=dark" alt="Tech Stack Icons" />
 </p>
 
-| Category / المجال | Technologies / اللغات |
-| --- | --- |
-| **Web Frontend / تطوير الواجهات** | HTML5, CSS3, JavaScript |
-| **Systems & Performance / الأنظمة والأداء** | C, C++, C#, Rust |
-| **Scripting & Automation / السكربتات والأتمتة** | Python, Lua |
+```javascript
+// tools_I_use organized | اللغات والتقنيات منظّمة
+class About extends Me {
+  const myProfile = {
+    handle: "@ll_io8",
+    telegram: "[https://t.me/ll_io8](https://t.me/ll_io8)",
+    role: "Full-Stack & Systems Developer",
+    status: "Open to Work | متاح للعمل",
 
-<br />
+    ProgrammingLanguages: ["C", "C++", "C#", "Python", "Rust", "Lua", "JavaScript"],
+    WebTechnologies: ["HTML5", "CSS3", "JavaScript", "WebAssembly"],
+    WhatIBuild: ["Web Apps", "Developer Tool Suites", "Educational Platforms", "Browser Games"],
 
-## Featured Projects | أبرز المشاريع
-
-| Project / المشروع | Description (EN) | الوصف (AR) | Link / الرابط |
-| --- | --- | --- | --- |
-| **ToolVerse** | Arabic utility & developer suite with 44 built-in tools | مجموعة أدوات عربية للمطورين والمستخدمين تضم 44 أداة | [Live Demo](https://toolverseh.netlify.app/) |
-| **ChessMaster** | Interactive chess trainer powered by Stockfish WASM | مدرب شطرنج تفاعلي يعمل بمحرك Stockfish WASM | [Live Demo](http://chessmaste.rf.gd/) |
-| **EduTech** | Iraqi educational web platform | منصة تعليمية عراقية على الويب | [Live Demo](https://edutech.kesug.com) |
-| **ArDraw** | Interactive web-based drawing application | تطبيق رسم تفاعلي على المتصفح | [Live Demo](http://ardraw.rf.gd/) |
-| **MineKr** | Browser-based Minecraft-inspired experience | تجربة ألعاب مستوحاة من ماينكرافت على المتصفح | [Live Demo](https://minekr.netlify.app) |
-| **ProgrammingMas** | Programming & developer web project | مشروع ويب مخصص للبرمجة والمطورين | [Live Demo](https://programmingmas.netlify.app) |
-| **GroupDr** | Deployed web application project | تطبيق ويب منشور ومتاح للتجربة | [Live Demo](https://groupdr.netlify.app) |
-
-<br />
-
-## Why Work With Me? | لماذا العمل معي؟
-
-- **End-to-End Execution | تنفيذ متكامل:** 7+ live projects built, deployed, and accessible directly in the browser. / أكثر من 7 مشاريع حقيقية مبنية ومنشورة ومباشرة على المتصفح.
-- **Multi-Language Flexibility | مرونة بعدة لغات:** Comfortable across web (`HTML`, `CSS`, `JavaScript`), scripting (`Python`, `Lua`), and systems (`C`, `C++`, `C#`, `Rust`). / إجادة العمل بين تطوير الويب والسكربتات ولغات الأنظمة.
-- **Practical Product Focus | تركيز على التجربة العملية:** Building clean, responsive, Arabic-friendly tools and interactive apps. / بناء أدوات وتطبيقات تفاعلية سريعة، متجاوبة، وداعمة للعربية.
-
-<br />
-
-## Connect | التواصل
-
-<p align="center">
-  <a href="https://t.me/ll_io8">
-    <img src="https://img.shields.io/badge/Message%20me%20on%20Telegram-@ll__io8-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram @ll_io8" />
-  </a>
-</p>
-
-- **Telegram | تليكرام:** [@ll_io8](https://t.me/ll_io8)
-- **Availability | التوفر:** Open to freelance, remote, and full-time roles. / متاح لفرص العمل الحر، العمل عن بُعد، والوظائف بدوام كامل.
-
-<p align="center">
-  <sub>Thanks for visiting — feel free to message <strong><a href="https://t.me/ll_io8">@ll_io8</a></strong> on Telegram for collaborations or job opportunities.</sub><br />
-  <sub>شكراً لزيارتك — لا تتردد بالتواصل مع <strong><a href="https://t.me/ll_io8">@ll_io8</a></strong> على تليكرام لأي تعاون أو فرصة عمل.</sub>
-</p>
+    liveProjects: {
+      ToolVerse: "[https://toolverseh.netlify.app/](https://toolverseh.netlify.app/)",
+      ChessMaster: "[http://chessmaste.rf.gd/](http://chessmaste.rf.gd/)",
+      EduTech: "[https://edutech.kesug.com](https://edutech.kesug.com)",
+      ArDraw: "[http://ardraw.rf.gd/](http://ardraw.rf.gd/)",
+      MineKr: "[https://minekr.netlify.app](https://minekr.netlify.app)",
+      ProgrammingMas: "[https://programmingmas.netlify.app](https://programmingmas.netlify.app)",
+      GroupDr: "[https://groupdr.netlify.app](https://groupdr.netlify.app)",
+    },
+  };
+}
