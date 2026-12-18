@@ -5,7 +5,7 @@
 
 <!-- Typing Animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+%40ll_io8+%E2%80%94+Full-Stack+%26+Systems+Developer;Building+Web+Apps%2C+Tools+%26+Browser+Games;HTML+%7C+CSS+%7C+JS+%7C+TS+%7C+PHP+%7C+MySQL+%7C+Kotlin+%7C+C+%7C+C%2B%2B+%7C+C%23+%7C+Python+%7C+Rust+%7C+Lua" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+%40ll_io8+%E2%80%94+Full-Stack+%26+Systems+Developer;Building+Web+Apps%2C+Tools+%26+Browser+Games;HTML+%7C+CSS+%7C+JS+%7C+TS+%7C+JSON+%7C+PHP+%7C+MySQL+%7C+Kotlin+%7C+C+%7C+C%2B%2B+%7C+C%23+%7C+Python+%7C+Rust+%7C+Lua" alt="Typing SVG" />
 </p>
 
 <!-- Avatar & Bio -->
@@ -40,11 +40,14 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,mysql,kotlin,c,cpp,cs,py,rust,lua&theme=dark" alt="Tech Stack Icons" />
 </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
+</p>
 
 | Category / المجال | Technologies / اللغات |
 | --- | --- |
 | **Web Frontend / تطوير الواجهات** | HTML5, CSS3, JavaScript, TypeScript |
-| **Backend & Database / الباك إند وقواعد البيانات** | PHP, MySQL |
+| **Backend, Data & DB / الباك إند والبيانات** | PHP, MySQL, JSON |
 | **Mobile & Apps / التطبيقات** | Kotlin, C# |
 | **Systems & Performance / الأنظمة والأداء** | C, C++, Rust |
 | **Scripting & Automation / السكربتات والأتمتة** | Python, Lua |
@@ -68,7 +71,7 @@
 ## Why Work With Me? | لماذا العمل معي؟
 
 - **End-to-End Execution | تنفيذ متكامل:** 7+ live projects built, deployed, and accessible directly in the browser. / أكثر من 7 مشاريع حقيقية مبنية ومنشورة ومباشرة على المتصفح.
-- **Multi-Language Flexibility | مرونة بعدة لغات:** Comfortable across web (`HTML`, `CSS`, `JavaScript`, `TypeScript`), backend & DB (`PHP`, `MySQL`), apps (`Kotlin`, `C#`), scripting (`Python`, `Lua`), and systems (`C`, `C++`, `Rust`). / إجادة العمل بين تطوير الويب والباك إند وقواعد البيانات والتطبيقات ولغات الأنظمة.
+- **Multi-Language Flexibility | مرونة بعدة لغات:** Comfortable across web (`HTML`, `CSS`, `JavaScript`, `TypeScript`), backend & data (`PHP`, `MySQL`, `JSON`), apps (`Kotlin`, `C#`), scripting (`Python`, `Lua`), and systems (`C`, `C++`, `Rust`). / إجادة العمل بين تطوير الويب والباك إند والبيانات وقواعد البيانات والتطبيقات ولغات الأنظمة.
 - **Practical Product Focus | تركيز على التجربة العملية:** Building clean, responsive, Arabic-friendly tools and interactive apps. / بناء أدوات وتطبيقات تفاعلية سريعة، متجاوبة، وداعمة للعربية.
 
 <br />
